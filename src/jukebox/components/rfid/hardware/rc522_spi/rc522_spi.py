@@ -1,8 +1,6 @@
 # Standard imports from python packages
 import logging
-
 import pirc522
-
 import jukebox.cfghandler
 from components.rfid import ReaderBaseClass
 import misc.inputminus as pyil
@@ -143,9 +141,12 @@ class ReaderClass(ReaderBaseClass):
         return card_id
 
     def read_card(self) -> str:
+        self._logger.info("Hello")
         # Scan for cards
         if self.pin_irq is not None:
             self.device.wait_for_tag()
         if not self._keep_running:
             return ''
         return self._read_function()
+:q
+

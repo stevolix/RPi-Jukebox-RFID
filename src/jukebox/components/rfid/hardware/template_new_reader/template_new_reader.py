@@ -123,3 +123,4 @@ class ReaderClass(ReaderBaseClass):
         if not self._keep_running:
             return ''
         # third_party_reader_module.read_card() and so on
+
